@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CalcButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="backgroundTint">#616161</item>
+    </style>
+
+    <style name="CalcButton.Number">
+        <item name="backgroundTint">#757575</item>
+    </style>
+
+    <style name="CalcButton.Equals">
+        <item name="backgroundTint">#FF5722</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Basic_Calculator_App" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Optional customizations -->
+        <item name="colorPrimary">#FF5722</item>         <!-- e.g. orange for equals button -->
+        <item name="colorPrimaryVariant">#E64A19</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+</resources>
